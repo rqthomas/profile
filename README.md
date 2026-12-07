@@ -186,9 +186,9 @@ Rohit Shukla (Center for Ecosystem Forecasting)
 
 *Research Scientists*
 
-Mary Lofton (Center for Ecosystem Forecasting)
 Austin Delany (Center for Ecosystem Forecasting)
 Sarah Bogen (Center for Ecosystem Forecasting)
+Alyssa Willson (Center for Ecosystem Forecasting)
 
 *Alumni*
 
@@ -198,12 +198,14 @@ Michael Graham (PhD; Geospatial and Environmental Analysis; co-advised with Mega
 Maike Holthuijzen (Co-mentored with Cayelan Carey)  
 Kevin J. Horn (Post-doc)    
 Annika Jersild (MS)   
+Mary Lofton (Post-doc and Research Scientist; Center for Ecosystem Forecasting)
 Ryan McClure (Post-doc; Co-mentored with Cayelan Carey)        
 Wyatt McCurdy (MS)     
 Tadhg Moore (Post-doc; Co-mentored with Cayelan Carey)     
 Freya Olsson (Post-doc; Co-mentored with Cayelan Carey) 
 Laura Puckett (UG)   
-John Smith (PhD in Statistics; co-advised with Leah Johnson)  
+John Smith (PhD in Statistics; co-advised with Leah Johnson) 
+
 
 [top](#ecosystem-dynamics-and-forecasting)
 
