@@ -7,7 +7,11 @@ layout: default
 
 ## Pre-prints undergoing peer review
 
+Carey, C.C., A. Breef-Pilz, A.D. Delany, V. Daneshmand, R.J. Figuerido, P.C. Hanson, A.S.L. Lewis, F. Olsson, M.E. Schreiber, & R.Q. Thomas. A real-time, automated ecological monitoring workflow and data publication program to enable daily ecosystem forecasting. ESS Open Archive. https://doi.org/10.22541/essoar.15011733/v1
+
 Lofton, M.E., R.Q. Thomas, F. Olsson, A. Breef-Pilz, C. C. Carey, A. Neog, S. Fatemi, A. Karpatne, D. Howard, and H. Wander. (2025). The importance of a multi-model ensemble for predicting variable ecological time series across dynamic conditions. *ESS Open Archive.*  <http://dx.doi.org/10.22541/essoar.174785900.05100209/v1> 
+
+Shukla, R., C.C. Carey, and R.Q. Thomas. An agentic forecast-informed AI framework for real-time water quality research and management.  ESS Open Archive. https://doi.org/10.22541/essoar.15013214/v1 
 
 Stroud, M. C.C. Carey, G.H. Allen, and R.Q. Thomas. Integrating Satellite Data into Near-Term, Iterative Water Temperature Forecasting Workflows Improves the Scalability of Freshwater Forecasts. *ESS Open Archive.* <https://doi.org/10.22541/essoar.15008569/v1>
 
